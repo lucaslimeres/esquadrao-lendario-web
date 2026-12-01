@@ -17,16 +17,33 @@ function Bloco({ titulo, children }: { titulo: string; children: ReactNode }) {
 
 const linkExterno = "font-semibold underline underline-offset-4 hover:text-verde";
 
+const EMAIL_PRIVACIDADE = "ubentechnology@gmail.com";
+
 /** Covers the website and the iOS/Android app (the stores link here). */
 function Privacidade() {
   return (
     <Pagina>
-      <TituloPagina rotulo="Política de privacidade">Seus dados no Esquadrão Lendário</TituloPagina>
+      <TituloPagina rotulo="Seus dados no Esquadrão Lendário">Política de privacidade</TituloPagina>
       <div className="space-y-8 text-neutro-800">
         <p>
-          Atualizada em 21 de outubro de 2026. Vale para o site www.esquadraolendario.com.br e para o aplicativo Esquadrão Lendário para iPhone e
-          Android. Aqui explicamos, sem juridiquês, o que guardamos, para quê e como apagar.
+          Atualizada em 1º de dezembro de 2026. Esta é a política de privacidade do site www.esquadraolendario.com.br e do aplicativo Esquadrão
+          Lendário para iPhone e Android, publicados pela UBEN Technology. Aqui explicamos, sem juridiquês, o que guardamos, para quê e como
+          apagar.
         </p>
+
+        <Bloco titulo="Quem somos">
+          <p>
+            O Esquadrão Lendário é desenvolvido e publicado pela <strong>UBEN Technology</strong>, responsável pelo tratamento dos seus dados. No
+            Google Play, o app aparece como “Esquadrão Lendário” (com.ubentechnology.esquadraolendario), da desenvolvedora UBEN Technology.
+          </p>
+          <p>
+            Contato para privacidade:{" "}
+            <a className={linkExterno} href={`mailto:${EMAIL_PRIVACIDADE}`}>
+              {EMAIL_PRIVACIDADE}
+            </a>
+            .
+          </p>
+        </Bloco>
 
         <Bloco titulo="O que guardamos">
           <ul className="list-disc space-y-2 pl-5">
@@ -47,7 +64,10 @@ function Privacidade() {
               cartão; sabemos só se a sua conta tem a compra ativa, por meio do RevenueCat.
             </li>
           </ul>
-          <p>Não coletamos localização, contatos, fotos nem dados de saúde, e o jogo não usa ferramentas de análise de comportamento.</p>
+          <p>
+            Nós não pedimos acesso à localização do aparelho, contatos, fotos nem dados de saúde, e o jogo não usa ferramentas de análise de
+            comportamento. Os anúncios do app coletam alguns dados do aparelho, inclusive a localização aproximada; veja “Publicidade”.
+          </p>
         </Bloco>
 
         <Bloco titulo="Para que usamos">
@@ -65,7 +85,9 @@ function Privacidade() {
           </p>
           <p>
             <strong>No aplicativo</strong>, os anúncios vêm do Google AdMob. Para isso, o Google pode usar o identificador de publicidade do aparelho
-            (no iPhone, só se você permitir o rastreamento quando o app perguntar), dados do aparelho e a sua interação com os anúncios. Quando a lei
+            (no iPhone, só se você permitir o rastreamento quando o app perguntar), dados do aparelho (modelo, sistema e idioma), o endereço IP, a
+            localização aproximada calculada a partir dele e a sua interação com os anúncios. Esses dados servem para mostrar e medir os anúncios e
+            evitar fraude. Quando a lei
             exige, o app pede o seu consentimento antes de carregar anúncios, e você pode mudar a escolha em “Privacidade dos anúncios”, na aba
             Conta. Quem compra “Remover anúncios” não vê nenhum anúncio.
           </p>
@@ -103,7 +125,11 @@ function Privacidade() {
             <Link to="/excluir-conta" className={linkExterno}>
               Excluir conta
             </Link>
-            . Nos dois casos pedimos a sua senha de novo, para ninguém apagar a sua conta por engano.
+            . Nos dois casos pedimos a sua senha de novo, para ninguém apagar a sua conta por engano. Se não conseguir entrar na conta, escreva para{" "}
+            <a className={linkExterno} href={`mailto:${EMAIL_PRIVACIDADE}`}>
+              {EMAIL_PRIVACIDADE}
+            </a>
+            .
           </p>
         </Bloco>
 
@@ -114,7 +140,11 @@ function Privacidade() {
         <Bloco titulo="Seus direitos (LGPD)">
           <p>
             Você pode pedir para ver, corrigir ou apagar seus dados, inclusive a conta e todas as campanhas, e tirar dúvidas sobre esta política. É só
-            mandar uma mensagem pelo{" "}
+            escrever para{" "}
+            <a className={linkExterno} href={`mailto:${EMAIL_PRIVACIDADE}`}>
+              {EMAIL_PRIVACIDADE}
+            </a>{" "}
+            ou mandar uma mensagem pelo{" "}
             <Link to="/" hash="fale-conosco" className={linkExterno}>
               Fale conosco
             </Link>
