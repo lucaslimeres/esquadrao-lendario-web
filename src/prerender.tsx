@@ -32,7 +32,7 @@ export const PAGINAS: Pagina[] = [
   {
     caminho: "/privacidade",
     titulo: "Política de privacidade — Esquadrão Lendário",
-    descricao: "O que o Esquadrão Lendário guarda, para quê, cookies e anúncios do Google, e como pedir para apagar seus dados (LGPD).",
+    descricao: "Política de privacidade do site e do app Esquadrão Lendário, da UBEN Technology: o que guardamos, anúncios, contato e como apagar seus dados (LGPD).",
   },
 ];
 
